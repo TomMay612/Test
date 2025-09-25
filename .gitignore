@@ -1,0 +1,45 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# Turbo / monorepo helpers
+.turbo/
+.pnpm-store/
+
+# Coverage
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Frontend specific
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# Backend (Hardhat) specific
+backend/node_modules/
+backend/artifacts/
+backend/cache/
+backend/coverage/
+
+# Local-only deployments (keep sepolia in repo if desired)
+backend/deployments/localhost/**
+
